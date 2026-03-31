@@ -1,0 +1,20 @@
+2026-03-31 16:49:51
+	运行方法-signup
+	参数：	1-1991292929@qq.com	2-88888888	3-kali
+	返回-com.dong.base.User@f0e995e
+2026-03-31 16:49:51
+	运行方法-cancel
+	参数：	1-com.dong.base.User@f0e995e	2-88888888
+	返回-null
+2026-03-31 16:49:51
+	运行方法-login
+	参数：	1-3090123@qq.com	2-753159456
+	返回-com.dong.base.User@7a8fa663
+2026-03-31 16:49:51
+	运行方法-update
+	参数：	1-com.dong.base.User@7a8fa663	2-3090123996@qq.com	3-Dawn
+	返回-null
+2026-03-31 16:49:51
+	运行方法-change_password
+	参数：	1-3090123996@qq.com	2-074529	3-753159456
+	返回-null
